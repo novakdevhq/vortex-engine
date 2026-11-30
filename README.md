@@ -1,2 +1,5 @@
 # vortex-engine
-Lightweight Unity utilities and helpers (vortex-engine)
+
+Lightweight `Unity` utilities maintained by @novakdevhq.
+
+- Focus: Writing parsers, scrapers, and the tests that keep them honest.
